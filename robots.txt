@@ -1,0 +1,8 @@
+# PREVIEW: Bloqueia indexação enquanto estiver em endereço temporário.
+# NA PUBLICAÇÃO EM https://nutriraquelcardoso.com.br :
+# Substitua "Disallow: /" por:
+# Allow: /
+# Sitemap: https://nutriraquelcardoso.com.br/sitemap.xml
+
+User-agent: *
+Disallow: /
