@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- PREVIEW: Bloqueio temporário de indexação enquanto estiver no endereço de testes.
+       NA PUBLICAÇÃO EM https://nutriraquelcardoso.com.br :
+       1) Troque para <meta name="robots" content="index, follow">
+       2) Descomente a tag canonical abaixo
+       3) Atualize o robots.txt -->
+  <meta name="robots" content="noindex, nofollow">
+  <!-- <link rel="canonical" href="https://nutriraquelcardoso.com.br/"> -->
+
+  <title>Raquel Cardoso | Nutricionista Materno-Infantil em Juiz de Fora e Online</title>
+  <meta name="description" content="Raquel Cardoso, nutricionista em Juiz de Fora (MG) e online para todo o Brasil. Atendimento particular para gestantes, puérperas, introdução alimentar (6 meses a 2 anos) e seletividade alimentar infantil, inclusive em neurodivergentes.">
+  <meta name="author" content="Raquel Cardoso">
+  <meta name="geo.region" content="BR-MG">
+  <meta name="geo.placename" content="Juiz de Fora">
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Raquel Cardoso | Nutricionista Materno-Infantil em Juiz de Fora e Online">
+  <meta property="og:description" content="Atendimento nutricional particular presencial em Juiz de Fora e online para todo o Brasil: gestantes, puérperas, introdução alimentar e seletividade alimentar, inclusive em neurodivergentes.">
+  <meta property="og:image" content="assets/images/raquel-cardoso.webp">
+  <!-- Na produção, usar URL absoluta em og:url e og:image: https://nutriraquelcardoso.com.br/assets/images/raquel-cardoso.webp -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon inline SVG (folha + círculo acolhedor) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%235C244E'/%3E%3Cpath d='M32 16c-7 6-11 14-9 22 2 6 8 10 9 10s7-4 9-10c2-8-2-16-9-22z' fill='%23FAF7F2'/%3E%3Cpath d='M32 22v22' stroke='%235C244E' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Fontes Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Configuração centralizada do Google Analytics 4 (GA4)
+       Substitua 'G-XXXXXXXXXX' pelo ID real de medição do GA4 antes de publicar. -->
+  <script>
+    window.SITE_CONFIG = {
+      gaMeasurementId: 'G-XXXXXXXXXX'
+    };
+  </script>
+  <script src="assets/js/analytics.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+
+  <!-- Dados Estruturados (Schema.org) para SEO Local (Juiz de Fora) e Nacional (Online) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["MedicalBusiness", "Dietitian"],
+        "@id": "https://nutriraquelcardoso.com.br/#clinica",
+        "name": "Raquel Cardoso — Nutricionista Materno-Infantil",
+        "url": "https://nutriraquelcardoso.com.br/",
+        "image": "https://nutriraquelcardoso.com.br/assets/images/raquel-cardoso.webp",
+        "telephone": "+55-32-98879-2844",
+        "email": "raquelcardosonutricionista@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Juiz de Fora",
+          "addressRegion": "MG",
+          "addressCountry": "BR"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Juiz de Fora",
+            "sameAs": "https://www.wikidata.org/wiki/Q193017"
+          },
+          {
+            "@type": "Country",
+            "name": "Brasil"
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/raquelnutrimaternoinfantil/",
+          "https://linktr.ee/raquelnutrimaternoinfantil"
+        ],
+        "knowsAbout": [
+          "Nutrição Materno-Infantil",
+          "Nutrição para Gestantes",
+          "Nutrição no Puerpério e Amamentação",
+          "Introdução Alimentar de 6 meses a 2 anos",
+          "Seletividade Alimentar Infantil",
+          "Nutrição para Crianças Neurodivergentes",
+          "Nutrição Clínica",
+          "Nutrição Esportiva",
+          "Saúde da Mulher"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://nutriraquelcardoso.com.br/#raquel",
+        "name": "Raquel Cardoso",
+        "jobTitle": "Nutricionista Materno-Infantil",
+        "worksFor": {
+          "@id": "https://nutriraquelcardoso.com.br/#clinica"
+        },
+        "sameAs": [
+          "https://www.instagram.com/raquelnutrimaternoinfantil/"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Como funciona o atendimento presencial em Juiz de Fora e o atendimento online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O atendimento presencial acontece em Juiz de Fora (MG) e o atendimento online é realizado por videochamada para famílias de todo o Brasil, com avaliação individualizada, orientações práticas e plano alimentar adaptado à rotina da família."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "As consultas são particulares ou por convênio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As consultas são exclusivamente particulares, pensadas para oferecer tempo de escuta acolhedora, acompanhamento próximo e orientações personalizadas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quando procurar orientação para introdução alimentar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O acompanhamento é indicado tanto antes dos 6 meses, para preparar a família com segurança sobre sinais de prontidão e cortes seguros, quanto durante toda a fase de 6 meses a 2 anos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Você atende crianças neurodivergentes com seletividade alimentar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Atuo com o tratamento da seletividade alimentar infantil, inclusive em crianças neurodivergentes como TEA, TDAH e Síndrome de Down, respeitando o ritmo sensorial da criança e a realidade da família."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- Cabeçalho -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Raquel Cardoso - Início">
+        <!-- Sugestão de logotipo 01 aplicada no preview (ver propostas-logo.html para comparar 3 opções) -->
+        <svg class="brand-mark" viewBox="0 0 44 44" width="44" height="44" aria-hidden="true">
+          <circle cx="22" cy="22" r="21" fill="#F6EFF4" stroke="#5C244E" stroke-width="1.5"/>
+          <circle cx="22" cy="22" r="15.5" fill="none" stroke="#4A6B53" stroke-width="1" stroke-dasharray="3 2.5"/>
+          <path d="M22 11c-5.5 4.8-8.2 10.8-6.6 16.8 1.2 4.3 5.2 6.8 6.6 6.8s5.4-2.5 6.6-6.8C30.2 21.8 27.5 15.8 22 11z" fill="#5C244E"/>
+          <path d="M22 15.5v16.5M22 23.5l4-3.2M22 26.5l-3.8-2.8" stroke="#FAF7F2" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <strong>Raquel Cardoso</strong>
+          <span>Nutricionista Materno-Infantil</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#atuacao">Atuação</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#atendimento">Atendimento</a>
+        <a href="#materiais">Curso e E-books</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://api.whatsapp.com/send?phone=5532988792844&text=Oi!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio!"
+          class="btn btn-primary btn-sm"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-ga-event="whatsapp_click"
+          data-ga-location="header"
+        >
+          Agendar consulta
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menu de navegação"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Menu mobile">
+        <a href="#atuacao">Áreas de atuação</a>
+        <a href="#sobre">Sobre a Raquel</a>
+        <a href="#atendimento">Presencial e Online</a>
+        <a href="#materiais">Curso e E-books</a>
+        <a href="#duvidas">Dúvidas frequentes</a>
+        <a
+          href="https://api.whatsapp.com/send?phone=5532988792844&text=Oi!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio!"
+          class="btn btn-primary btn-block"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-ga-event="whatsapp_click"
+          data-ga-location="mobile_menu"
+        >
+          Agendar pelo WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-badge">
+            <span class="dot" aria-hidden="true"></span>
+            Juiz de Fora, MG (Presencial) • Todo o Brasil (Online)
+          </div>
+
+          <h1>
+            Nutrição materno-infantil com <em>leveza, acolhimento</em> e segurança para toda a família.
+          </h1>
+
+          <p class="hero-lead">
+            Sou <strong>Raquel Cardoso</strong>, nutricionista com atendimento particular focado em
+            <strong>gestantes</strong>, <strong>puérperas</strong>,
+            <strong>introdução alimentar de 6 meses a 2 anos</strong> e
+            <strong>tratamento da seletividade alimentar infantil</strong>, inclusive em crianças neurodivergentes.
+          </p>
+
+          <div class="hero-ctas">
+            <a
+              href="https://api.whatsapp.com/send?phone=5532988792844&text=Oi!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio!"
+              class="btn btn-primary btn-lg"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-ga-event="whatsapp_click"
+              data-ga-location="hero"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.81 14.08c-.24.69-1.42 1.32-1.97 1.4-.51.08-1.16.11-1.87-.12-.44-.14-.99-.32-1.71-.63-3-1.3-4.96-4.32-5.11-4.52-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.08 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.72-.16 1.41z"/>
+              </svg>
+              Agendar consulta pelo WhatsApp
+            </a>
+            <a href="#atuacao" class="btn btn-secondary btn-lg">
+              Conhecer como posso ajudar
+            </a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Destaques do atendimento">
+            <li>
+              <span class="check-icon" aria-hidden="true">✓</span>
+              Atendimento particular e individualizado
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">✓</span>
+              Presencial em Juiz de Fora e online no Brasil
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">✓</span>
+              Base científica + olhar materno acolhedor
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="portrait-frame">
+            <div class="portrait-backdrop" aria-hidden="true"></div>
+            <img
+              src="assets/images/raquel-cardoso.webp"
+              alt="Nutricionista Raquel Cardoso sorrindo em ambiente de cozinha acolhedora"
+              width="768"
+              height="1150"
+              loading="eager"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Áreas de Atuação -->
+    <section class="section section-surface" id="atuacao">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Áreas de Atuação</span>
+          <h2>Em quais fases eu acompanho você e sua família</h2>
+          <p>
+            Cada fase da maternidade e da infância traz dúvidas únicas. Meu trabalho une evidência científica, escuta sem julgamentos e estratégias possíveis para a rotina real da sua casa.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid-2">
+          <!-- Gestantes -->
+          <article class="specialty-card">
+            <div class="card-icon icon-plum" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21c4.5-3.2 7-6.8 7-11a5 5 0 0 0-7-4.5A5 5 0 0 0 5 10c0 4.2 2.5 7.8 7 11z"/>
+                <path d="M12 10.5v4M10 12.5h4"/>
+              </svg>
+            </div>
+            <h3>Nutrição para Gestantes</h3>
+            <p>
+              Atuo com o acompanhamento nutricional durante toda a gestação, promovendo saúde para a mãe e para o desenvolvimento do bebê desde o útero — sem terrorismo nutricional nem restrições desnecessárias.
+            </p>
+            <ul class="card-list">
+              <li>Aporte adequado de nutrientes essenciais (como ômega-3/DHA, ferro e vitamina B12)</li>
+              <li>Ganho de peso saudável e manejo de enjoos, azia ou alterações nos exames</li>
+              <li>Preparação prática para uma alimentação equilibrada antes da chegada do bebê</li>
+            </ul>
+          </article>
+
+          <!-- Puérperas -->
+          <article class="specialty-card">
+            <div class="card-icon icon-sage" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="7" r="3.5"/>
+                <path d="M5.5 20a6.5 6.5 0 0 1 13 0"/>
+                <path d="M17.5 8.5c1.5 0 2.5 1 2.5 2.5 0 2-2.5 3.5-2.5 3.5S15 13 15 11c0-1.5 1-2.5 2.5-2.5z"/>
+              </svg>
+            </div>
+            <h3>Puérperas e Amamentação</h3>
+            <p>
+              Atuo com o cuidado da mulher no pós-parto, um momento intenso que exige energia, recuperação nutricional e um cardápio simples de manter com um recém-nascido nos braços.
+            </p>
+            <ul class="card-list">
+              <li>Suporte nutricional específico para o período da amamentação</li>
+              <li>Reposição de vitaminas e minerais para disposição e recuperação materna</li>
+              <li>Organização de refeições e lanches rápidos para a rotina real do puerpério</li>
+            </ul>
+          </article>
+
+          <!-- Introdução Alimentar -->
+          <article class="specialty-card">
+            <div class="card-icon icon-terracotta" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="13" r="7"/>
+                <path d="M9 13h6M12 10v6"/>
+                <path d="M12 3v3"/>
+              </svg>
+            </div>
+            <h3>Introdução Alimentar (6 meses a 2 anos)</h3>
+            <p>
+              Atuo com a introdução alimentar segura, tranquila e individualizada nos primeiros 1.000 dias de vida, ajudando pais e cuidadores a conduzirem essa etapa com confiança e sem medo.
+            </p>
+            <ul class="card-list">
+              <li>Avaliação dos sinais de prontidão e escolha do método ideal (BLW, participativa ou tradicional)</li>
+              <li>Cortes seguros, prevenção de engasgos e introdução correta de alimentos alergênicos</li>
+              <li>Evolução das texturas e cardápio adequado dos 6 meses até os 2 anos</li>
+            </ul>
+          </article>
+
+          <!-- Seletividade Alimentar -->
+          <article class="specialty-card specialty-featured">
+            <div class="card-icon icon-plum" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 8.2l5-.7L12 3z"/>
+              </svg>
+            </div>
+            <div class="card-badge">Atuação em todo o Brasil (Online) e Juiz de Fora</div>
+            <h3>Seletividade Alimentar, inclusive em Neurodivergentes</h3>
+            <p>
+              Atuo com o tratamento acolhedor e estruturado da seletividade alimentar infantil — inclusive em crianças neurodivergentes (TEA, TDAH, Síndrome de Down e outras condições) — para ampliar o repertório alimentar sem traumas.
+            </p>
+            <ul class="card-list">
+              <li>Investigação cuidadosa de causas orgânicas, sensoriais, comportamentais e de rotina</li>
+              <li>Estratégias gentis de aproximação alimentar, trocas inteligentes e organização do ambiente</li>
+              <li>Acolhimento real à família, reduzindo o estresse à mesa e melhorando o aporte nutricional</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="atuo-banner">
+          <p>
+            <strong>Formação ampliada na prática clínica:</strong> formada em Nutrição desde 2016, também atuo com <strong>nutrição materno-infantil</strong>, <strong>saúde da mulher</strong>, <strong>nutrição clínica</strong> e <strong>nutrição esportiva</strong> — cuidando da saúde da mãe, da criança e da família de forma integrada.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre a Raquel Cardoso -->
+    <section class="section" id="sobre">
+      <div class="container about-grid">
+        <div class="about-story">
+          <span class="section-tag">Sobre mim</span>
+          <h2>De mãe para mães e famílias: quando a ciência encontrou a vivência real</h2>
+          <p>
+            Sou <strong>Raquel Cardoso</strong>, nutricionista formada em 2016 (<span class="crn-tag">CRN: [Número a confirmar]</span>). O meu mergulho profundo na nutrição materno-infantil começou ainda antes da chegada do meu filho — enquanto tentante, durante a gestação e, especialmente, nos desafios práticos da maternidade e dos primeiros anos de vida.
+          </p>
+          <p>
+            Estudei incansavelmente para oferecer o melhor cuidado nutricional ao meu próprio filho e percebi que esse conhecimento precisava ir além da minha casa. Hoje, levo essa dedicação para o consultório presencial em <strong>Juiz de Fora</strong> e para atendimentos <strong>online em todo o Brasil</strong>.
+          </p>
+          <p>
+            Acredito que comer bem na infância não nasce da pressão, da comparação ou da culpa, mas de um ambiente seguro, respeitoso e bem orientado — onde qualidade, variedade e vínculo caminham juntos nos primeiros 1.000 dias e por toda a infância.
+          </p>
+
+          <div class="pillars-row">
+            <div class="pillar-item">
+              <strong>Escuta sem julgamentos</strong>
+              <span>Cada criança e cada família têm uma história e uma rotina única.</span>
+            </div>
+            <div class="pillar-item">
+              <strong>Prática possível</strong>
+              <span>Orientações claras sobre rótulos, cardápio, lancheira e refeições em família.</span>
+            </div>
+            <div class="pillar-item">
+              <strong>Cuidado baseado em evidências</strong>
+              <span>Atualização constante em nutrição infantil, gestação e neurodivergência.</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="about-card">
+          <div class="about-card-header">
+            <span class="about-card-label">Perfil Profissional</span>
+            <h3>Raquel Cardoso</h3>
+            <p class="crn-placeholder">Nutricionista • CRN [A confirmar antes da publicação]</p>
+          </div>
+          <ul class="about-checklist">
+            <li>
+              <strong>Graduação em Nutrição</strong>
+              <span>Formada desde 2016</span>
+            </li>
+            <li>
+              <strong>Áreas em que atuo</strong>
+              <span>Nutrição Materno-Infantil, Saúde da Mulher, Nutrição Clínica e Nutrição Esportiva</span>
+            </li>
+            <li>
+              <strong>Foco clínico principal</strong>
+              <span>Gestantes, puérperas, introdução alimentar (6 meses a 2 anos) e seletividade alimentar infantil (inclusive em neurodivergentes)</span>
+            </li>
+            <li>
+              <strong>Locais de atendimento</strong>
+              <span>Presencial em Juiz de Fora (MG) e Online para todo o Brasil</span>
+            </li>
+          </ul>
+          <a
+            href="https://api.whatsapp.com/send?phone=5532988792844&text=Oi!%20Gostaria%20de%20saber%20mais%20sobre%20as%20consultas!"
+            class="btn btn-primary btn-block"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-ga-event="whatsapp_click"
+            data-ga-location="sobre_card"
+          >
+            Conversar sobre sua necessidade
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Como Funciona: Presencial e Online -->
+    <section class="section section-plum-soft" id="atendimento">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Modalidades de Consulta</span>
+          <h2>Atendimento particular em Juiz de Fora e Online em todo o Brasil</h2>
+          <p>
+            Escolha o formato mais confortável para a sua família. Nos dois formatos, a consulta é individualizada e conduzida com calma para tirar todas as suas dúvidas.
+          </p>
+        </div>
+
+        <div class="modality-grid">
+          <article class="modality-card">
+            <div class="modality-badge">Presencial • Juiz de Fora, MG</div>
+            <h3>Consulta Presencial em Juiz de Fora</h3>
+            <p>
+              Para gestantes, puérperas, bebês e crianças em <strong>Juiz de Fora (MG)</strong> e região que desejam um acompanhamento próximo em consultório, em ambiente pensado para acolher a família com tranquilidade.
+            </p>
+            <ul>
+              <li>Atendimento particular com tempo dedicado à escuta da família</li>
+              <li>Avaliação nutricional completa adequada à fase da gestante, bebê ou criança</li>
+              <li>Orientações práticas adaptadas à rotina doméstica e escolar</li>
+            </ul>
+          </article>
+
+          <article class="modality-card">
+            <div class="modality-badge badge-sage">Online • Todo o Brasil</div>
+            <h3>Consulta Online para Todo o Brasil</h3>
+            <p>
+              Atendimento particular por videochamada para famílias de qualquer cidade do Brasil — ideal para quem busca orientação segura na introdução alimentar ou acompanhamento da seletividade alimentar sem sair de casa.
+            </p>
+            <ul>
+              <li>Mesmo cuidado, profundidade e escuta da consulta presencial</li>
+              <li>Mais conforto para crianças neurodivergentes ou bebês pequenos, no ambiente seguro de casa</li>
+              <li>Envio digital de materiais de apoio, plano e orientações personalizadas</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="steps-strip" aria-label="Etapas do atendimento">
+          <div class="step-box">
+            <span class="step-num">01</span>
+            <h4>Agendamento pelo WhatsApp</h4>
+            <p>Você envia uma mensagem informando se busca consulta presencial em Juiz de Fora ou atendimento online, e qual a sua demanda.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-num">02</span>
+            <h4>Consulta e Escuta Acolhedora</h4>
+            <p>Avaliamos histórico, rotina, preferências, exames e dificuldades da gestante, do bebê ou da criança com olhar individualizado.</p>
+          </div>
+          <div class="step-box">
+            <span class="step-num">03</span>
+            <h4>Plano Prático e Leve</h4>
+            <p>Você sai com direcionamentos claros, possíveis de aplicar no dia a dia, respeitando o tempo e as necessidades de toda a família.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Produtos Digitais -->
+    <section class="section" id="materiais">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Curso e E-books</span>
+          <h2>Materiais digitais para apoiar a alimentação da sua família</h2>
+          <p>
+            Além das consultas individuais, desenvolvi guias práticos e um curso completo para ajudar mães, pais e cuidadores no dia a dia com bebês e crianças.
+          </p>
+        </div>
+
+        <div class="products-grid">
+          <!-- Produto 1: Guia IA -->
+          <article class="product-card">
+            <div class="product-visual visual-sage">
+              <span class="product-category">Combo com 7 E-books</span>
+              <div class="product-emblem" aria-hidden="true">🥑</div>
+            </div>
+            <div class="product-body">
+              <h3>Guia da Introdução Alimentar Segura</h3>
+              <p class="product-sub">Para bebês de 6 meses a 2 anos</p>
+              <p>
+                Um guia completo para conduzir a introdução alimentar de forma simples, descomplicada e saudável — esclarecendo quando começar, métodos, alimentos alergênicos, cortes seguros, alimentos da safra, utensílios, planejamento de cardápio e receitas acima de 9 meses.
+              </p>
+              <ul class="product-features">
+                <li>7 e-books complementares (6m–1 ano e acima de 1 ano)</li>
+                <li>Cortes seguros e prevenção de engasgos</li>
+                <li>Exemplos de cardápio e planejamento individual</li>
+              </ul>
+              <a
+                href="https://nutriraquelcardoso.com.br/ebooksdeintroducaoalimentar/"
+                class="btn btn-outline btn-block"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-ga-event="product_click"
+                data-ga-product="guia_introducao_alimentar"
+              >
+                Conhecer o Guia de Introdução Alimentar
+              </a>
+            </div>
+          </article>
+
+          <!-- Produto 2: Curso Meu Segundo Prato -->
+          <article class="product-card product-highlight">
+            <div class="product-visual visual-plum">
+              <span class="product-category">Curso Online Completo</span>
+              <div class="product-emblem" aria-hidden="true">🍽️</div>
+            </div>
+            <div class="product-body">
+              <h3>Meu Segundo Prato: Vencendo a Seletividade Alimentar</h3>
+              <p class="product-sub">Passo a passo para famílias com crianças seletivas</p>
+              <p>
+                Curso criado para mães e famílias cansadas da recusa alimentar e da hora das refeições tensa. Aborda causas orgânicas, neurodivergências (TEA, TDAH, Síndrome de Down, AH/SD), rotina, ambiente, trocas inteligentes, doces e passo a passo do comer.
+              </p>
+              <ul class="product-features">
+                <li>5 módulos práticos + bônus (rotina visual editável e e-books de apoio)</li>
+                <li>Estratégias específicas para seletividade e neurodivergência</li>
+                <li>Grupo semanal de WhatsApp para tirar dúvidas</li>
+              </ul>
+              <a
+                href="https://meusegundoprato.my.canva.site/"
+                class="btn btn-primary btn-block"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-ga-event="product_click"
+                data-ga-product="curso_meu_segundo_prato"
+              >
+                Conhecer o curso Meu Segundo Prato
+              </a>
+            </div>
+          </article>
+
+          <!-- Produto 3: E-book de Receitas -->
+          <article class="product-card">
+            <div class="product-visual visual-terracotta">
+              <span class="product-category">+100 Receitas + Bônus</span>
+              <div class="product-emblem" aria-hidden="true">🍎</div>
+            </div>
+            <div class="product-body">
+              <h3>E-book de Receitas Para Toda a Família</h3>
+              <p class="product-sub">Crianças acima de 2 anos e família + Bônus Lancheira Saudável</p>
+              <p>
+                Compilado com mais de 100 receitas fáceis e nutritivas pensadas para melhorar a alimentação infantil e estimular uma boa relação da criança com os alimentos, acompanhado de um guia bônus para montar uma lancheira saudável.
+              </p>
+              <ul class="product-features">
+                <li>Mais de 100 receitas práticas e nutritivas</li>
+                <li>Ideal para crianças a partir de 2 anos e toda a casa</li>
+                <li>Inclui Bônus: guia de lancheira saudável com opções de cardápio</li>
+              </ul>
+              <a
+                href="https://hotmart.com/pt-br/marketplace/produtos/e-book-de-receitas-para-toda-a-familia/P96812775D"
+                class="btn btn-outline btn-block"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-ga-event="product_click"
+                data-ga-product="ebook_receitas_familia"
+              >
+                Ver detalhes do E-book de Receitas
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-surface" id="duvidas">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="section-tag">Dúvidas Frequentes</span>
+          <h2>Perguntas comuns antes de agendar sua consulta</h2>
+          <p>
+            Se a sua dúvida não estiver aqui, você pode me chamar diretamente no WhatsApp para conversar sobre o momento da sua família.
+          </p>
+          <a
+            href="https://api.whatsapp.com/send?phone=5532988792844&text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20as%20consultas!"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-ga-event="whatsapp_click"
+            data-ga-location="faq"
+          >
+            Tirar dúvida no WhatsApp
+          </a>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Como funciona o atendimento presencial em Juiz de Fora e o atendimento online?</summary>
+            <div class="faq-answer">
+              <p>
+                O atendimento presencial é realizado em Juiz de Fora (MG) e o atendimento online acontece por videochamada para famílias em qualquer lugar do Brasil. Nos dois formatos, realizo uma avaliação completa e elaboro orientações práticas personalizadas para a fase da gestante, puérpera, bebê ou criança.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>As consultas são particulares ou por convênio?</summary>
+            <div class="faq-answer">
+              <p>
+                O atendimento é particular, garantindo uma consulta sem pressa, com escuta acolhedora e acompanhamento individualizado para a realidade da sua família.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Qual é o melhor momento para agendar a consulta de introdução alimentar?</summary>
+            <div class="faq-answer">
+              <p>
+                O ideal é procurar orientação um pouco antes de o bebê completar 6 meses, para que a família se prepare com calma sobre sinais de prontidão, métodos, cortes seguros e introdução de alergênicos. Também atendo bebês que já iniciaram a introdução alimentar até os 2 anos para ajustar texturas, variedade e rotina.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Você atende crianças neurodivergentes com seletividade alimentar?</summary>
+            <div class="faq-answer">
+              <p>
+                Sim. Atuo com o tratamento da seletividade alimentar infantil, inclusive em crianças neurodivergentes (como TEA, TDAH e Síndrome de Down). O acompanhamento respeita o perfil sensorial da criança, evita pressões à mesa e orienta os pais com estratégias gentis e aplicáveis.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como faço para agendar uma consulta ou tirar dúvidas sobre os cursos e e-books?</summary>
+            <div class="faq-answer">
+              <p>
+                Para consultas presenciais em Juiz de Fora ou online, o agendamento é feito diretamente pelo WhatsApp (32) 98879-2844. Para dúvidas sobre os materiais digitais, você também pode entrar em contato pelo e-mail raquelcardosonutricionista@gmail.com.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final / Contato -->
+    <section class="section cta-section" id="contato">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-copy">
+            <span class="section-tag section-tag-light">Agendamento e Contato</span>
+            <h2>Vamos construir uma relação mais leve e saudável com a alimentação?</h2>
+            <p>
+              Atendimento particular presencial em <strong>Juiz de Fora, MG</strong> e <strong>online para todo o Brasil</strong>. Entre em contato pelo WhatsApp para verificar disponibilidade e agendar sua consulta.
+            </p>
+            <div class="cta-buttons">
+              <a
+                href="https://api.whatsapp.com/send?phone=5532988792844&text=Oi!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio!"
+                class="btn btn-light btn-lg"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-ga-event="whatsapp_click"
+                data-ga-location="final_cta"
+              >
+                Agendar pelo WhatsApp: (32) 98879-2844
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h3>Canais Oficiais</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">WhatsApp</span>
+                <a
+                  href="https://api.whatsapp.com/send?phone=5532988792844&text=Oi!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio!"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-ga-event="whatsapp_click"
+                  data-ga-location="contact_card"
+                >
+                  (32) 98879-2844
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">E-mail</span>
+                <a
+                  href="mailto:raquelcardosonutricionista@gmail.com"
+                  data-ga-event="email_click"
+                  data-ga-location="contact_card"
+                >
+                  raquelcardosonutricionista@gmail.com
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">Instagram</span>
+                <a
+                  href="https://www.instagram.com/raquelnutrimaternoinfantil/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-ga-event="instagram_click"
+                  data-ga-location="contact_card"
+                >
+                  @raquelnutrimaternoinfantil
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">Local de atuação</span>
+                <span>Juiz de Fora, MG • Online em todo o Brasil</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Raquel Cardoso</strong>
+        <p>Nutricionista Materno-Infantil • CRN [A confirmar]</p>
+        <p class="footer-location">Atendimento particular presencial em Juiz de Fora, MG e online para todo o Brasil.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#atuacao">Áreas de atuação</a></li>
+          <li><a href="#sobre">Sobre mim</a></li>
+          <li><a href="#atendimento">Presencial e Online</a></li>
+          <li><a href="#materiais">Curso e E-books</a></li>
+          <li><a href="#duvidas">Dúvidas frequentes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contato e Redes</h4>
+        <ul>
+          <li>
+            <a
+              href="https://api.whatsapp.com/send?phone=5532988792844&text=Oi!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio!"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-ga-event="whatsapp_click"
+              data-ga-location="footer"
+            >
+              WhatsApp: (32) 98879-2844
+            </a>
+          </li>
+          <li>
+            <a
+              href="mailto:raquelcardosonutricionista@gmail.com"
+              data-ga-event="email_click"
+              data-ga-location="footer"
+            >
+              raquelcardosonutricionista@gmail.com
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.instagram.com/raquelnutrimaternoinfantil/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-ga-event="instagram_click"
+              data-ga-location="footer"
+            >
+              Instagram @raquelnutrimaternoinfantil
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://linktr.ee/raquelnutrimaternoinfantil"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Linktree oficial
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Raquel Cardoso • Nutricionista Materno-Infantil. Todos os direitos reservados.</p>
+      <p class="preview-note">Versão de preview (noindex ativo) — CRN e detalhes finais aguardando confirmação.</p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a
+    href="https://api.whatsapp.com/send?phone=5532988792844&text=Oi!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio!"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Agendar consulta pelo WhatsApp"
+    data-ga-event="whatsapp_click"
+    data-ga-location="floating_button"
+  >
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.81 14.08c-.24.69-1.42 1.32-1.97 1.4-.51.08-1.16.11-1.87-.12-.44-.14-.99-.32-1.71-.63-3-1.3-4.96-4.32-5.11-4.52-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.08 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.72-.16 1.41z"/>
+    </svg>
+    <span>Agendar</span>
+  </a>
+</body>
+</html>
